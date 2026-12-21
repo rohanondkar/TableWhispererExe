@@ -84,7 +84,7 @@ Column widths follow the window:
 Shown only in this packaged build.
 
 - **Continue** opens the table that is already saved.
-- **New table** starts a session.
+- **New table** asks for a name in the window, then starts a session.
 - **Options** opens display, audio, and graphics. Back does not stop the API.
 - **Credits** names the title music.
 - **Quit** closes this exe and the Python process it started.
